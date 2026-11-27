@@ -1,8 +1,9 @@
 // ==UserScript==
-// @name         哈基米积分助手 · Edge / Microsoft Rewards 拟人自动积分
+// @name         哈基米微软积分助手 - Microsoft Rewards / 必应积分自动完成（防风控拟人版）
+// @name:en      Hakimi Microsoft Rewards Helper (Bing & Edge Auto Points)
 // @namespace    https://github.com/ikura23/hakimi-edge-rewards
-// @version      2.0.0
-// @description  低频拟人完成 Microsoft Rewards 每日打卡、日常浏览、+100/+5 拼图自动跳过与必应自然搜索；内置稳健老号/新号养号/仅打卡三档防风控模式、15 分钟冷却避让与人机验证自动熔断。
+// @version      2.0.1
+// @description  微软积分（Microsoft Rewards / 必应积分 / Edge 积分）低频拟人自动助手：自动完成每日打卡、日常浏览、+100/+5 拼图自动跳过与必应自然搜索；内置稳健老号/新号养号/仅打卡三档防风控模式、15 分钟冷却避让与人机验证自动熔断。
 // @author       ikura23
 // @license      MIT
 // @homepageURL  https://github.com/ikura23/hakimi-edge-rewards
@@ -355,10 +356,10 @@
       .btn-s { background: rgba(35,44,71,0.9); color: #dbe4ff; border: 1px solid rgba(148,163,210,0.2); }
       .btn-d { background: rgba(248,113,113,0.16); color: #fca5a5; border: 1px solid rgba(248,113,113,0.3); }
     </style>
-    <button id="fab" class="fab">✦ 哈基米积分助手</button>
+    <button id="fab" class="fab">✦ 哈基米微软积分</button>
     <div id="card" class="card">
       <div class="top">
-        <div class="title">✦ 哈基米积分助手 <span style="font-size:10px;color:#647499;">油猴版 v2.0</span></div>
+        <div class="title">✦ 哈基米微软积分助手 <span style="font-size:10px;color:#647499;">v2.0.1</span></div>
         <button id="btnMin" class="mini-btn">收起</button>
       </div>
       <div class="body">
@@ -535,7 +536,7 @@
       setMsg("今日任务全部完成啦！", "所有打卡、日常浏览、拼图跳过与搜索均已安全完成～");
       $s("barIn").style.width = "100%";
       try {
-        GM_notification({ title: "哈基米积分助手", text: "今日 Microsoft Rewards 积分任务已全部完成！", timeout: 5000 });
+        GM_notification({ title: "哈基米微软积分助手", text: "今日微软积分（Microsoft Rewards）任务已全部完成！", timeout: 5000 });
       } catch (_) {}
     } finally {
       running = false;

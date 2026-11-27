@@ -632,7 +632,7 @@ async function runMainPipeline() {
       countdownRemaining: 0,
       countdownTotal: 0,
     });
-    notifyUser("哈基米积分助手 · 今日任务完成", msg);
+    notifyUser("哈基米微软积分助手 · 今日任务完成", msg);
   } catch (err) {
     const errMsg = String(err?.message || err);
     addLog(`运行异常：${errMsg}`);

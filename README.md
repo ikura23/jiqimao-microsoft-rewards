@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="edge-extension/icons/icon128.png" width="96" height="96" alt="哈基米积分助手" />
-  <h1>哈基米积分助手 · Edge Rewards</h1>
-  <p>纯原生 Microsoft Edge MV3 扩展 &amp; 油猴脚本（Greasy Fork）｜低频拟人、防风控、开机自跑 Microsoft Rewards 积分任务</p>
+  <img src="edge-extension/icons/icon128.png" width="96" height="96" alt="哈基米微软积分助手" />
+  <h1>哈基米微软积分助手（Microsoft Rewards / 必应积分）</h1>
+  <p>纯原生 Microsoft Edge MV3 扩展 &amp; 油叉（Greasy Fork）油猴脚本｜微软积分低频拟人防风控自动完成工具</p>
 </div>
 
 ---
@@ -27,7 +27,7 @@
 ## 两种安装方式
 
 ### 方式一：纯 Microsoft Edge 扩展（推荐，体验最完整）
-1. 在本仓库 [Releases](https://github.com/ikura23/hakimi-edge-rewards/releases) 下载 `hakimi-edge-rewards-edge-v2.0.0.zip` 并解压（或直接克隆本仓库使用 `edge-extension/` 目录）。
+1. 在本仓库 [Releases](https://github.com/ikura23/hakimi-edge-rewards/releases) 下载最新 `hakimi-edge-rewards-edge-v2.0.1.zip` 并解压（或直接克隆本仓库使用 `edge-extension/` 目录）。
 2. 在 Microsoft Edge 地址栏打开 `edge://extensions`。
 3. 打开左侧 **「开发人员模式」** 开关。
 4. 点击右上角 **「加载解压缩的扩展」**，选择解压后的 `edge-extension` 文件夹即可！
