@@ -10,7 +10,7 @@ New-Item -ItemType Directory -Force -Path $DistDir | Out-Null
 
 $Manifest = Get-Content (Join-Path $ExtDir "manifest.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 $Ver = $Manifest.version
-$OutZip = Join-Path $DistDir "hakimi-edge-rewards-edge-v$Ver.zip"
+$OutZip = Join-Path $DistDir "jiqimao-microsoft-rewards-edge-v$Ver.zip"
 if (Test-Path $OutZip) { Remove-Item $OutZip -Force }
 
 Compress-Archive -Path (Join-Path $ExtDir "*") -DestinationPath $OutZip -CompressionLevel Optimal

@@ -49,7 +49,7 @@ function render(st, cfg, logLines) {
   $("pillText").textContent = pText;
   $("statusPill").className = `pill ${pCls}`;
 
-  $("headline").textContent = st.headline || "哈基米准备就绪";
+  $("headline").textContent = st.headline || "极其猫准备就绪";
   $("detail").textContent = st.detail || "";
 
   if (st.countdownRemaining > 0 && st.countdownTotal > 0) {
@@ -225,7 +225,7 @@ $("btnManualRefresh").addEventListener("click", async () => {
 $("btnPrimary").addEventListener("click", async () => {
   if ($("btnPrimary").textContent === "开始运行") {
     await sendMsg({ type: "start" });
-    showToast("哈基米开始干活啦～");
+    showToast("极其猫开始干活啦～");
   } else {
     const r = await sendMsg({ type: "pause_toggle" });
     showToast(r.paused ? "已暂停任务" : "已继续执行");

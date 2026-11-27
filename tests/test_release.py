@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EXT = ROOT / "edge-extension"
-US = ROOT / "userscript" / "hakimi-edge-rewards.user.js"
+US = ROOT / "userscript" / "jiqimao-microsoft-rewards.user.js"
 
 
 class TestOpenSourceRelease(unittest.TestCase):
@@ -49,7 +49,7 @@ class TestOpenSourceRelease(unittest.TestCase):
         self.assertIn("GM_xmlhttpRequest", text)
 
     def test_release_zip_exists_and_contains_manifest(self) -> None:
-        zips = list((ROOT / "dist").glob("hakimi-edge-rewards-edge-v*.zip"))
+        zips = list((ROOT / "dist").glob("jiqimao-microsoft-rewards-edge-v*.zip"))
         self.assertTrue(zips, "未找到构建好的 dist/*.zip 发布包")
         with zipfile.ZipFile(zips[0], "r") as zf:
             names = set(zf.namelist())

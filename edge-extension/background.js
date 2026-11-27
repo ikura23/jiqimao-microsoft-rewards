@@ -25,8 +25,8 @@ let logs = [];
 
 let state = {
   state: "IDLE", // IDLE / RUNNING / COOLING / PAUSED / DONE / ALERT / STOPPED
-  headline: "哈基米准备就绪啦",
-  detail: "点击「开始运行」或开启「启动 Edge 自动运行」，哈基米会帮你低频拟人完成今日积分任务～",
+  headline: "极其猫准备就绪啦",
+  detail: "点击「开始运行」或开启「启动自跑」，极其猫会帮你低频拟人完成今日微软积分任务～",
   countdownText: "",
   countdownRemaining: 0,
   countdownTotal: 0,
@@ -627,12 +627,12 @@ async function runMainPipeline() {
     await persistState({
       state: "DONE",
       headline: `今日任务全部搞定啦！（可用 ${state.availablePoints ?? "--"}）`,
-      detail: "后台工作标签页已自动关闭，哈基米功成身退～",
+      detail: "后台工作标签页已自动关闭，极其猫功成身退～",
       countdownText: "",
       countdownRemaining: 0,
       countdownTotal: 0,
     });
-    notifyUser("哈基米微软积分助手 · 今日任务完成", msg);
+    notifyUser("极其猫微软积分助手 · 今日任务完成", msg);
   } catch (err) {
     const errMsg = String(err?.message || err);
     addLog(`运行异常：${errMsg}`);
@@ -875,7 +875,7 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
       isPaused = !isPaused;
       await persistState({
         state: isPaused ? "PAUSED" : "RUNNING",
-        headline: isPaused ? "已暂停任务" : "哈基米继续干活啦～",
+        headline: isPaused ? "已暂停任务" : "极其猫继续干活啦～",
         detail: isPaused ? "先歇一会儿，点「继续运行」随时恢复。" : "正在恢复当前积分任务...",
       });
       sendResponse({ ok: true, paused: isPaused });
